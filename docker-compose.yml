@@ -1,0 +1,8 @@
+services:
+  itmo_chat:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: itmo_chat
+    container_name: itmo_chat
+    command: ["/start"]
